@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/denMaier/proxmox-notify/compare/v0.1.5...v0.1.6) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump the cargo group with 3 updates ([#18](https://github.com/denMaier/proxmox-notify/issues/18)) ([1ae8b59](https://github.com/denMaier/proxmox-notify/commit/1ae8b59d593c4d358a9613d7890725eff9d0f9cc))
+
 ## [0.1.5](https://github.com/denMaier/proxmox-notify/compare/v0.1.4...v0.1.5) (2026-12-02)
 
 
